@@ -1,0 +1,20 @@
+{
+  "name": "学术英语翻译 · 刷题系统",
+  "short_name": "翻译刷题",
+  "description": "南京师范大学《学术英语翻译》第二阶段测试 五套真题刷题系统",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f6fb",
+  "theme_color": "#2f4fd0",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
